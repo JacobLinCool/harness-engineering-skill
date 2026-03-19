@@ -1,0 +1,4 @@
+interface:
+  display_name: "Harness Engineering"
+  short_description: "Bootstrap and migrate agent-first repo docs"
+  default_prompt: "Use $harness-engineering to bootstrap or migrate a repository into an agent-first harness-engineering knowledge store."
